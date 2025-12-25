@@ -1,0 +1,101 @@
+
+  {
+    "added_at": "2025-04-11T17:55:44Z",
+    "track": {
+      "album": {
+        "album_type": "single",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/4Pi9tjQs6ThpAowRnw65Uh"
+            },
+            "href": "https://api.spotify.com/v1/artists/4Pi9tjQs6ThpAowRnw65Uh",
+            "id": "4Pi9tjQs6ThpAowRnw65Uh",
+            "name": "iskrit",
+            "type": "artist",
+            "uri": "spotify:artist:4Pi9tjQs6ThpAowRnw65Uh"
+          },
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/1zz7w3LGBIbE2mzoSsPea7"
+            },
+            "href": "https://api.spotify.com/v1/artists/1zz7w3LGBIbE2mzoSsPea7",
+            "id": "1zz7w3LGBIbE2mzoSsPea7",
+            "name": "ioneweb",
+            "type": "artist",
+            "uri": "spotify:artist:1zz7w3LGBIbE2mzoSsPea7"
+          }
+        ],
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/6iy4YhhNfNyR39bFV1isaE"
+        },
+        "href": "https://api.spotify.com/v1/albums/6iy4YhhNfNyR39bFV1isaE",
+        "id": "6iy4YhhNfNyR39bFV1isaE",
+        "images": [
+          {
+            "height": 640,
+            "width": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2736f51139efce47d2e01da8052"
+          },
+          {
+            "height": 300,
+            "width": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e026f51139efce47d2e01da8052"
+          },
+          {
+            "height": 64,
+            "width": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048516f51139efce47d2e01da8052"
+          }
+        ],
+        "is_playable": true,
+        "name": "плохохорошо",
+        "release_date": "2024-03-22",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "type": "album",
+        "uri": "spotify:album:6iy4YhhNfNyR39bFV1isaE"
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4Pi9tjQs6ThpAowRnw65Uh"
+          },
+          "href": "https://api.spotify.com/v1/artists/4Pi9tjQs6ThpAowRnw65Uh",
+          "id": "4Pi9tjQs6ThpAowRnw65Uh",
+          "name": "iskrit",
+          "type": "artist",
+          "uri": "spotify:artist:4Pi9tjQs6ThpAowRnw65Uh"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1zz7w3LGBIbE2mzoSsPea7"
+          },
+          "href": "https://api.spotify.com/v1/artists/1zz7w3LGBIbE2mzoSsPea7",
+          "id": "1zz7w3LGBIbE2mzoSsPea7",
+          "name": "ioneweb",
+          "type": "artist",
+          "uri": "spotify:artist:1zz7w3LGBIbE2mzoSsPea7"
+        }
+      ],
+      "disc_number": 1,
+      "duration_ms": 179792,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "QM4TX2438981"
+      },
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/3Kr8E3SeLoYEMmqef2BBEq"
+      },
+      "href": "https://api.spotify.com/v1/tracks/3Kr8E3SeLoYEMmqef2BBEq",
+      "id": "3Kr8E3SeLoYEMmqef2BBEq",
+      "is_local": false,
+      "is_playable": true,
+      "name": "плохохорошо",
+      "popularity": 30,
+      "preview_url": null,
+      "track_number": 1,
+      "type": "track",
+      "uri": "spotify:track:3Kr8E3SeLoYEMmqef2BBEq"
+    }
+  }
